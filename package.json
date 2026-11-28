@@ -1,0 +1,17 @@
+{
+  "name": "it-inventar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inventarisierungssoftware für IT-Unternehmen: Hardware, Lizenzen, Zubehör, Mitarbeiter, Standorte, Wartung und Inventur",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning scripts/seed.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "license": "MIT"
+}

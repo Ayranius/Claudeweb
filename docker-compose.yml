@@ -1,0 +1,17 @@
+services:
+  inventar:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - inventar-data:/data
+    environment:
+      # Beim ersten Start angelegter Administrator (danach ohne Wirkung)
+      INVENTAR_ADMIN_USER: admin
+      # INVENTAR_ADMIN_PASSWORD: bitte-setzen   # leer = zufälliges Passwort im Log
+      # Hinter einem HTTPS-Reverse-Proxy aktivieren:
+      # INVENTAR_SECURE_COOKIES: "1"
+      # INVENTAR_TRUST_PROXY: "1"
+volumes:
+  inventar-data:
